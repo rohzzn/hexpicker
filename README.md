@@ -3,6 +3,7 @@
   <h3 align="center">Hex Picker</h3> 
 </p>
 <p align="center">A simple and easy-to-use color picker for your project.</p>
+<p align="center"><a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a></p>
 <p align="center"> </p>
 
 <br>
